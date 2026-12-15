@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ma page personnelle</title>
+<meta name="claude:search" content="CV en ligne d'un ingénieur BTP hydraulicien et consultant en SIG, au style sombre et élégant. On y lit sa présentation, ses compétences par domaine, son parcours professionnel, ses projets illustrés de photos de terrain, sa formation et ses coordonnées, avec un lien vers son profil LinkedIn. Un portrait rond accompagne le nom, et une illustration nocturne de barrage, de réservoir et de courbes de niveau occupe l'en-tête. Aussi appelée page CV, portfolio d'ingénieur ou carte de visite web.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0f1d24;--bg2:#152a33;--bg3:#1f3c48;--ink:#eef3f1;--mute:#a9bcc0;--acc:#ff6f59;--sand:#f3d9b1;--water:#5fb3c9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ph img{transition:none}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Syne,system-ui,sans-serif;line-height:1.05;margin:0;color:var(--ink)}
+h1{font-size:clamp(36px,5.4vw,54px);font-weight:800}
+h2{font-size:clamp(30px,4vw,44px);font-weight:700;margin-bottom:28px}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 14px;max-width:64ch}
+a{color:inherit}
+svg{max-width:100%}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:rgba(15,29,36,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--bg3)}
+nav .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:Syne,sans-serif;font-size:20px}
+nav b span{color:var(--acc)}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 11px;text-decoration:none;color:var(--mute);border-radius:8px}
+nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--bg2)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.me{display:block;width:clamp(104px,12vw,140px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid var(--acc);box-shadow:0 0 0 8px var(--bg2);margin-bottom:24px}
+.role{color:var(--acc);font-weight:700;font-size:18px;margin:18px 0 14px}
+.lead{font-size:18px;color:var(--mute)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;border:2px solid var(--acc);background:var(--acc);color:#1a0d09;cursor:pointer;font:inherit;font-weight:700}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--bg3)}
+.btn.ghost:hover{border-color:var(--sand)}
+.art{border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.art svg{display:block;width:100%;height:auto}
+.alt{background:var(--bg2)}
+.cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-content:start}
+.facts div{border-top:1px solid var(--bg3);padding-top:14px}
+.facts strong{display:block;font-family:Syne,sans-serif;font-size:38px;color:var(--sand);line-height:1.05}
+.facts span{color:var(--mute);font-size:15px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.sk{background:var(--bg2);border-radius:20px;padding:22px 24px}
+.sk h3{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.sk h3 svg{flex:none;width:34px;height:34px}
+.sk p{color:var(--mute);margin-bottom:12px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tags span{font-size:14px;padding:5px 11px;border-radius:99px;background:var(--bg3);color:var(--sand)}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid var(--bg3)}
+.steps time{font-family:Syne,sans-serif;color:var(--acc);font-weight:700;font-size:17px;line-height:1.3}
+.steps h3{margin-bottom:6px}
+.steps p{color:var(--mute);margin:0}
+.steps em{font-style:normal;color:var(--sand);font-weight:700}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.card{background:var(--bg2);border-radius:20px;overflow:hidden}
+.media{display:block;width:100%;aspect-ratio:4/3;overflow:hidden;padding:0;border:0;background:var(--bg3)}
+.media svg,.media img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.ph{cursor:zoom-in;position:relative}
+.ph img{transition:transform .4s}
+.ph:hover img{transform:scale(1.03)}
+.ph::after{content:"Photo de terrain";position:absolute;left:12px;top:12px;font:700 13px Manrope,sans-serif;background:rgba(15,29,36,.85);color:var(--ink);padding:4px 10px;border-radius:99px}
+.txt{padding:20px 22px 24px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--mute);margin:0}
+.card .cap{margin-top:12px;font-size:14px;color:var(--sand);border-top:1px solid var(--bg3);padding-top:10px}
+dialog{border:0;padding:0;background:var(--bg2);color:var(--ink);border-radius:18px;max-width:min(92vw,900px);max-height:92vh;overflow:auto}
+dialog::backdrop{background:rgba(5,12,16,.85)}
+dialog img{display:block;width:100%;max-height:78vh;object-fit:contain;background:#000}
+dialog .bar2{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:12px 18px}
+dialog p{margin:0;font-size:15px;color:var(--mute)}
+dialog .close{min-height:44px;padding:0 18px;border-radius:99px;border:2px solid var(--bg3);background:transparent;color:var(--ink);font:inherit;font-weight:700;cursor:pointer;flex:none}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.edu article{border-left:3px solid var(--water);padding:4px 0 4px 20px}
+.edu strong{display:block;font-family:Syne,sans-serif;color:var(--water);font-size:28px;line-height:1.1;margin-bottom:8px}
+.edu p{color:var(--mute);margin:6px 0 0}
+.contact{background:var(--acc);color:#1a0d09}
+.contact h2,.contact h3{color:#1a0d09}
+.contact p{color:#2b1510}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.way{background:rgba(26,13,9,.09);border-radius:16px;padding:16px 20px}
+.way small{display:block;font-size:14px;opacity:.8}
+.way a,.way b{font-weight:700;font-size:17px;overflow-wrap:anywhere;text-decoration:none}
+.way a{text-decoration:underline;text-underline-offset:3px}
+.contact .btn{background:#1a0d09;color:var(--ink);border-color:#1a0d09;margin-top:16px;min-height:44px;font-size:15px}
+#ok{font-size:14px;margin-left:10px}
+footer{padding:28px max(5vw,16px);color:var(--mute);font-size:14px;text-align:center}
+@media(max-width:860px){.hero,.cols{grid-template-columns:minmax(0,1fr)}.art{order:-1}}
+@media(max-width:600px){.steps li{grid-template-columns:minmax(0,1fr);gap:6px}nav ul{display:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="in"><b>Héritier<span>.</span></b>
+<ul><li><a href="#apropos">À propos</a></li><li><a href="#competences">Compétences</a></li><li><a href="#parcours">Parcours</a></li><li><a href="#projets">Projets</a></li><li><a href="#formation">Formation</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="band"><div class="in hero">
+<div>
+<img class="me" src="photo.jpg" alt="Portrait de Kumba Takaishe Héritier" width="132" height="132">
+<h1>Kumba Takaishe Héritier</h1>
+<p class="role">Ingénieur BTP hydraulicien · Consultant en hydraulique et SIG</p>
+<p class="lead">J'accompagne les projets d'eau potable, de plomberie sanitaire, d'assainissement pluvial, d'hydrologie et d'ouvrages en béton armé, de l'étude de faisabilité jusqu'au suivi technique, en RDC.</p>
+<div class="btns"><a class="btn" href="#contact">Me contacter</a><a class="btn ghost" href="#projets">Voir mes projets</a><a class="btn ghost" href="https://www.linkedin.com/in/h%C3%A9ritier-kumba-8b46701a7" target="_blank" rel="noopener">LinkedIn</a></div>
+</div>
+<div class="art" role="img" aria-label="Illustration : un barrage et son réservoir de nuit, avec des courbes de niveau et un drone de relevé">
+<svg viewBox="0 0 640 480" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#091820"/><stop offset="1" stop-color="#244a5a"/></linearGradient>
+<linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6f82"/><stop offset="1" stop-color="#16394a"/></linearGradient>
+<linearGradient id="fall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe6ef"/><stop offset="1" stop-color="#5fb3c9" stop-opacity=".3"/></linearGradient>
+<linearGradient id="river" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5fb3c9"/><stop offset="1" stop-color="#1f4c5e"/></linearGradient>
+<radialGradient id="moon"><stop offset="0" stop-color="#fff4e2"/><stop offset="1" stop-color="#f3d9b1"/></radialGradient>
+</defs>
+<rect width="640" height="480" fill="url(#sky)"/>
+<circle cx="500" cy="80" r="60" fill="#f3d9b1" opacity=".07"/>
+<circle cx="500" cy="80" r="28" fill="url(#moon)"/>
+<g fill="#fff4e2" opacity=".75"><circle cx="90" cy="60" r="1.5"/><circle cx="180" cy="40" r="1.2"/><circle cx="280" cy="78" r="1.3"/><circle cx="380" cy="34" r="1.1"/><circle cx="590" cy="150" r="1.2"/><circle cx="140" cy="120" r="1"/><circle cx="420" cy="110" r="1"/></g>
+<!-- far hills -->
+<path d="M0 210 Q90 150 180 190 T360 175 T520 165 T640 185 V300 H0Z" fill="#244a58" opacity=".8"/>
+<!-- reservoir -->
+<path d="M0 230 Q160 215 320 222 T640 228 V300 H0Z" fill="url(#lake)"/>
+<path d="M486 236 h28 M480 248 h40 M490 260 h20" stroke="#f3d9b1" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+<!-- near hills with contour lines -->
+<path d="M0 260 Q60 230 140 250 L200 300 L0 480Z" fill="#1a3a45"/>
+<path d="M640 255 Q560 230 470 252 L430 300 L640 480Z" fill="#1a3a45"/>
+<g fill="none" stroke="#5fb3c9" stroke-width="1.4" opacity=".35">
+<path d="M0 300 Q70 270 150 290"/><path d="M0 340 Q80 305 170 330"/><path d="M0 385 Q90 345 185 375"/><path d="M0 430 Q90 395 190 425"/>
+<path d="M640 295 Q570 268 490 290"/><path d="M640 338 Q560 305 470 330"/><path d="M640 382 Q550 345 455 375"/><path d="M640 428 Q550 392 450 425"/>
+</g>
+<!-- dam wall -->
+<path d="M150 250 Q320 236 490 250 L460 330 Q320 318 180 330 Z" fill="#c9c2b6"/>
+<path d="M150 250 Q320 236 490 250 L486 260 Q320 247 154 260 Z" fill="#efe8dc"/>
+<path d="M180 330 Q320 318 460 330 L456 340 Q320 328 184 340Z" fill="#8f877b"/>
+<g stroke="#a39b8f" stroke-width="2"><line x1="230" y1="252" x2="220" y2="330"/><line x1="410" y1="252" x2="420" y2="330"/></g>
+<!-- spillway water -->
+<path d="M292 248 h56 l6 84 h-68 Z" fill="url(#fall)"/>
+<g stroke="#eaf8fb" stroke-width="2" opacity=".7"><line x1="302" y1="255" x2="300" y2="325"/><line x1="320" y1="255" x2="320" y2="328"/><line x1="338" y1="255" x2="340" y2="325"/></g>
+<!-- river downstream -->
+<path d="M282 336 Q320 330 360 336 Q400 380 380 420 Q350 470 420 480 H230 Q300 450 270 410 Q245 370 282 336Z" fill="url(#river)"/>
+<ellipse cx="320" cy="342" rx="50" ry="8" fill="#eaf8fb" opacity=".45"/>
+<!-- survey marker -->
+<g transform="translate(110 360)"><path d="M0 0 C-16 -20 -14 -40 0 -40 C14 -40 16 -20 0 0Z" fill="#ff6f59"/><circle cy="-27" r="6" fill="#1a0d09"/><ellipse cy="2" rx="10" ry="3" fill="#0c171c" opacity=".6"/></g>
+<!-- drone -->
+<g transform="translate(470 150)">
+<path d="M-60 40 L-30 4 M60 40 L30 4" stroke="#ff6f59" stroke-width="1.5" opacity=".5" stroke-dasharray="4 5"/>
+<path d="M-60 40 L60 40 L30 4 L-30 4Z" fill="#ff6f59" opacity=".07"/>
+<rect x="-18" y="-8" width="36" height="14" rx="5" fill="#2c3d44"/>
+<rect x="-18" y="-8" width="36" height="4" rx="2" fill="#5a6f77"/>
+<line x1="-18" y1="-4" x2="-38" y2="-12" stroke="#2c3d44" stroke-width="4"/><line x1="18" y1="-4" x2="38" y2="-12" stroke="#2c3d44" stroke-width="4"/>
+<ellipse cx="-38" cy="-15" rx="16" ry="3" fill="#a9bcc0" opacity=".7"/><ellipse cx="38" cy="-15" rx="16" ry="3" fill="#a9bcc0" opacity=".7"/>
+<circle cy="8" r="4" fill="#ff6f59"/>
+</g>
+</svg>
+</div>
+</div></header>
+
+<section id="apropos" class="band alt"><div class="in cols">
+<div>
+<h2>À propos de moi</h2>
+<p>Ingénieur BTP spécialisé en hydraulique, avec plus de cinq ans d'expérience en études et suivi de projets. J'interviens sur l'alimentation en eau potable, l'assainissement, l'hydrologie, les ouvrages en béton armé et les systèmes d'information géographique.</p>
+<p>J'ai contribué à des missions menées avec des bureaux d'études, des organismes publics et des partenaires de développement en RDC. Rigoureux et précis, j'accompagne les projets de l'étude de faisabilité à leur suivi technique.</p>
+</div>
+<div class="facts">
+<div><strong>5 ans +</strong><span>d'expérience</span></div>
+<div><strong>6</strong><span>missions présentées ici</span></div>
+<div><strong>4</strong><span>langues</span></div>
+<div><strong>Kinshasa</strong><span>RDC</span></div>
+</div>
+</div></section>
+
+<section id="competences" class="band"><div class="in">
+<h2>Compétences</h2>
+<div class="skills" id="skills"></div>
+</div></section>
+
+<section id="parcours" class="band alt"><div class="in">
+<h2>Parcours</h2>
+<ol class="steps" id="steps"></ol>
+</div></section>
+
+<section id="projets" class="band"><div class="in">
+<h2>Projets choisis</h2>
+<div class="proj" id="proj"></div>
+</div></section>
+
+<section id="formation" class="band alt"><div class="in">
+<h2>Formation</h2>
+<div class="edu">
+<article><strong>2019 – 2021</strong><h3>Diplôme d'Ingénieur BTP, spécialité hydraulique</h3><p>Institut National des Bâtiments et des Travaux Publics, Kinshasa</p></article>
+<article><strong>2015 – 2019</strong><h3>Diplôme d'Ingénieur BTP, spécialité hydraulique</h3><p>Institut National des Bâtiments et des Travaux Publics, Kinshasa</p></article>
+</div>
+</div></section>
+
+<section id="contact" class="band contact"><div class="in cols">
+<div>
+<h2>Travaillons ensemble</h2>
+<p>Un projet d'eau, d'assainissement, de cartographie ou de construction ? Écrivez-moi ou appelez-moi pour en parler.</p>
+</div>
+<div>
+<div class="ways">
+<div class="way"><small>E-mail</small><a href="mailto:heritiertakaishe@gmail.com" id="mail">heritiertakaishe@gmail.com</a></div>
+<div class="way"><small>Téléphone</small><a href="tel:+243821987987">+243 821 987 987</a></div>
+<div class="way"><small>LinkedIn</small><a href="https://www.linkedin.com/in/h%C3%A9ritier-kumba-8b46701a7" target="_blank" rel="noopener">linkedin.com/in/héritier-kumba-8b46701a7</a></div>
+<div class="way"><small>Localisation</small><b>Kinshasa, RDC</b></div>
+<div class="way"><small>Langues</small><b>Français, lingala (maternelle), swahili et kikongo (notions)</b></div>
+</div>
+<button class="btn" id="copy" type="button">Copier l'adresse e-mail</button><span id="ok" role="status"></span>
+</div>
+</div></section>
+
+<dialog id="lb"><img src="" alt=""><div class="bar2"><p></p><button class="close" type="button">Fermer</button></div></dialog>
+
+<footer>© 2026 Kumba Takaishe Héritier · Ingénieur BTP hydraulicien</footer>
+
+<script>
+{
+const ic={
+water:'<svg viewBox="0 0 34 34"><path d="M17 4C11 12 8 17 8 21a9 9 0 0 0 18 0c0-4-3-9-9-17z" fill="#5fb3c9"/><path d="M13 21a4 4 0 0 0 4 4" stroke="#eaf8fb" stroke-width="2" fill="none" stroke-linecap="round"/></svg>',
+map:'<svg viewBox="0 0 34 34"><path d="M4 8l8-3 10 3 8-3v21l-8 3-10-3-8 3z" fill="#1f3c48" stroke="#f3d9b1" stroke-width="2" stroke-linejoin="round"/><path d="M12 5v21M22 8v21" stroke="#f3d9b1" stroke-width="2"/><circle cx="17" cy="15" r="3" fill="#ff6f59"/></svg>',
+calc:'<svg viewBox="0 0 34 34"><path d="M4 26c5-10 9-14 13-8s8 2 13-10" stroke="#ff6f59" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M4 30h26M4 4v26" stroke="#a9bcc0" stroke-width="2"/></svg>',
+bldg:'<svg viewBox="0 0 34 34"><rect x="7" y="8" width="20" height="22" fill="#1f3c48" stroke="#f3d9b1" stroke-width="2"/><path d="M4 9l13-6 13 6" stroke="#f3d9b1" stroke-width="2" fill="none"/><g fill="#ff6f59"><rect x="11" y="13" width="4" height="4"/><rect x="19" y="13" width="4" height="4"/><rect x="15" y="22" width="4" height="8"/></g></svg>',
+more:'<svg viewBox="0 0 34 34"><ellipse cx="17" cy="9" rx="10" ry="4" fill="#5fb3c9"/><path d="M7 9v16c0 2 4 4 10 4s10-2 10-4V9" stroke="#5fb3c9" stroke-width="2" fill="none"/><path d="M7 17c0 2 4 4 10 4s10-2 10-4" stroke="#5fb3c9" stroke-width="2" fill="none"/></svg>'};
+const skills=[
+["water","Hydraulique et hydrologie","Études d'alimentation en eau potable, drainage, assainissement, irrigation, forages et micro-barrages.",[]],
+["map","SIG et cartographie","",["QGIS","ArcGIS Desktop","ArcGIS Pro","ArcGIS Online","ArcGIS Dashboard","Global Mapper","Google Earth"]],
+["calc","Modélisation et calcul","",["WaterCAD","EPANET","HEC-RAS","EPA SWMM","IFRAN-PLUS","GESFOR"]],
+["bldg","Bâtiment et conception","",["Revit MEP","Robot Structural Analysis","Revit Structure","AutoCAD","SketchUp","Twinmotion"]],
+["more","Autres","",["PostgreSQL","Microsoft Office","Topographie","Photogrammétrie par drone"]]];
+document.getElementById('skills').innerHTML=skills.map(([i,t,p,g])=>`<div class="sk"><h3>${ic[i]}${t}</h3>${p?`<p>${p}</p>`:''}${g.length?`<div class="tags">${g.map(x=>`<span>${x}</span>`).join('')}</div>`:''}</div>`).join('');
+
+const steps=[
+["Oct. 2025 – aujourd'hui","Consultant / Ingénieur de projet","ADS Afrika Development Systems","Cartographie et études de faisabilité pour des projets d'énergie, d'électricité et d'aménagement."],
+["Mai – juil. 2025","Consultant Ingénieur BTP hydraulicien / plombier sanitaire","HDC/OIM","Études d'infrastructures sanitaires et préparation de dossiers de faisabilité."],
+["Mars 2025 – mai 2026","Consultant Ingénieur BTP hydraulicien / plombier sanitaire","HDC-AC/PAAF","Actualisation de plans d'école et études d'installations d'eau et d'hygiène."],
+["Mai 2024 – oct. 2025","Ingénieur hydraulicien","TRACOM","Études hydrologiques et hydrauliques, drainage, assainissement et suivi de travaux."],
+["Nov. 2023 – avr. 2024","Ingénieur BTP hydraulicien","HDC-AC/PABEA-FNPSS","Études de faisabilité d'infrastructures de formation professionnelle."],
+["Nov. 2023 – févr. 2024","Consultant Ingénieur BTP","PLAMED","Suivi et contrôle de travaux de construction."]];
+document.getElementById('steps').innerHTML=steps.map(([d,t,w,p])=>`<li><time>${d}</time><div><h3>${t}</h3><p><em>${w}</em> · ${p}</p></div></li>`).join('');
+
+const pic={
+water:'<svg viewBox="0 -110 400 300" aria-hidden="true"><rect y="-110" width="400" height="300" fill="#1c3742"/><g stroke="#5fb3c9" stroke-width="5" fill="none" stroke-linecap="round"><path d="M40 150 H180 V60 H340"/><path d="M180 110 H300 V160"/><path d="M110 150 V90"/></g><g fill="#f3d9b1"><circle cx="40" cy="150" r="10"/><circle cx="340" cy="60" r="10"/><circle cx="300" cy="160" r="10"/><circle cx="110" cy="90" r="10"/></g><rect x="160" y="20" width="40" height="40" rx="4" fill="#ff6f59"/><path d="M168 34 h24 M168 44 h24" stroke="#1a0d09" stroke-width="3"/></svg>',
+dam:'<svg viewBox="0 -110 400 300" aria-hidden="true"><rect y="-110" width="400" height="300" fill="#16303a"/><path d="M0 70 Q100 60 160 66 V190 H0Z" fill="#2f6f82"/><path d="M160 40 L210 40 L250 190 H150Z" fill="#c9c2b6"/><path d="M160 40 L210 40 L212 50 L160 50Z" fill="#efe8dc"/><path d="M250 190 Q300 150 400 160 V190Z" fill="#5fb3c9" opacity=".7"/><rect x="290" y="80" width="60" height="44" rx="4" fill="#ff6f59"/><path d="M314 88 l-8 18 h10 l-6 14 16 -20 h-10 l6 -12z" fill="#1a0d09"/><path d="M215 120 Q260 110 290 104" stroke="#f3d9b1" stroke-width="3" fill="none" stroke-dasharray="6 6"/></svg>',
+solar:'<svg viewBox="0 -110 400 300" aria-hidden="true"><rect y="-110" width="400" height="300" fill="#2a2333"/><g fill="none" stroke="#f3d9b1" stroke-width="1.5" opacity=".35"><path d="M0 150 Q100 110 200 140 T400 120"/><path d="M0 120 Q100 80 200 110 T400 90"/><path d="M0 90 Q100 50 200 80 T400 60"/></g><circle cx="320" cy="50" r="22" fill="#ff6f59"/><g transform="translate(60 100)"><path d="M0 40 L30 0 H120 L90 40Z" fill="#244a58" stroke="#5fb3c9" stroke-width="2"/><path d="M45 0 L15 40 M75 0 L45 40 M105 0 L75 40 M8 20 H105" stroke="#5fb3c9" stroke-width="1.5"/><path d="M60 40 V70" stroke="#a9bcc0" stroke-width="4"/></g><g transform="translate(250 130)"><path d="M0 0 C-12 -16 -10 -32 0 -32 C10 -32 12 -16 0 0Z" fill="#5fb3c9"/><circle cy="-21" r="5" fill="#2a2333"/></g></svg>'};
+const proj=[
+["water","Eau potable, drainage et assainissement","Études hydrologiques et hydrauliques pour des projets d'eau potable, de drainage, d'assainissement et d'irrigation en RDC."],
+["dam","Micro-barrage et mini-centrale","Étude de faisabilité d'un micro-barrage agricole à Kananga et contribution aux études préparatoires d'une mini-centrale hydroélectrique à Mwepu."],
+["solar","Énergie et cartographie","Cartographie et études de faisabilité pour des projets d'électrification, d'énergie solaire et d'infrastructures sanitaires.",["nioki-drone.jpg","Pilotage de drone pour un projet d'électrification chez ADS, dans la cité de Nioki (Mai-Ndombe)."]]];
+document.getElementById('proj').innerHTML=proj.map(([i,t,p,ph])=>`<article class="card">${ph?`<button class="media ph" type="button" data-src="${ph[0]}" data-cap="${ph[1]}" aria-label="Agrandir la photo : ${ph[1]}"><img src="${ph[0]}" alt="${ph[1]}" loading="lazy"></button>`:`<div class="media">${pic[i]}</div>`}<div class="txt"><h3>${t}</h3><p>${p}</p>${ph?`<p class="cap">${ph[1]}</p>`:''}</div></article>`).join('');
+
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img'),lbc=lb.querySelector('p');
+document.getElementById('proj').addEventListener('click',e=>{
+  const b=e.target.closest('.ph');if(!b)return;
+  lbi.src=b.dataset.src;lbi.alt=b.dataset.cap;lbc.textContent=b.dataset.cap;
+  if(lb.showModal)lb.showModal();else lb.setAttribute('open','');
+});
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.closest('.close'))lb.close()});
+
+const ok=document.getElementById('ok');
+document.getElementById('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(document.getElementById('mail').textContent);ok.textContent='Adresse copiée.'}
+  catch(e){ok.textContent='Copie impossible : sélectionnez l’adresse à la main.'}
+});
+}
+</script>
+</body>
+</html>
